@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="questions">
+        <item>Canberra is the capital of Australia.</item>
+        <item>The Pacific Ocean is larger than the Atlantic Ocean.</item>
+        <item>The Nile is the longest river in the world.</item>
+    </string-array>
+
+    <!-- 1 = true, 0 = false -->
+    <integer-array name="answers">
+        <item>1</item>
+        <item>1</item>
+        <item>0</item>
+    </integer-array>
+</resources>

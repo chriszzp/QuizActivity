@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Fondo circular -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+    <!-- Mapa simplificado de Australia -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M60,80 L140,85 L145,100 L140,130 L120,140 L80,138 L65,120 L55,100 Z" />
+
+    <!-- Estrella (símbolo de Canberra) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,95 L102,101 L108,101 L103,105 L105,111 L100,107 L95,111 L97,105 L92,101 L98,101 Z" />
+</vector>
+

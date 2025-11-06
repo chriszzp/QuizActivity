@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Fondo circular azul -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M100,100m-90,0a90,90 0,1 1,180 0a90,90 0,1 1,-180 0" />
+
+    <!-- Olas del océano -->
+    <path
+        android:fillColor="#29B6F6"
+        android:pathData="M30,90 Q50,80 70,90 T110,90 T150,90 T190,90 L190,110 Q170,100 150,110 T110,110 T70,110 T30,110 Z" />
+
+    <path
+        android:fillColor="#0288D1"
+        android:pathData="M30,110 Q50,100 70,110 T110,110 T150,110 T190,110 L190,130 Q170,120 150,130 T110,130 T70,130 T30,130 Z" />
+
+    <!-- Barco pequeño -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M90,75 L110,75 L105,85 L95,85 Z" />
+    <path
+        android:fillColor="#FF5252"
+        android:pathData="M100,60 L110,75 L90,75 Z" />
+</vector>
+

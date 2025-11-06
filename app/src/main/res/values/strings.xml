@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuizActivity</string>
+    <string name="question_text">Canberra is the capital of Australia.</string>
+    <string name="true_button">True</string>
+    <string name="false_button">False</string>
+    <string name="correct_toast">Correct!</string>
+    <string name="incorrect_toast">Incorrect!</string>
+    <string name="quiz_finished">Resultado: %1$d / %2$d</string>
+
+    <!-- Nuevas cadenas para navegación y accesibilidad -->
+    <string name="next_button">Next</string>
+    <string name="prev_button">Previous</string>
+    <string name="next_desc">Next question</string>
+    <string name="prev_desc">Previous question</string>
+    <string name="question_image_desc">Question related image</string>
+    <string name="restart_button">Restart Quiz</string>
+</resources>
